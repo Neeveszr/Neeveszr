@@ -1,8 +1,16 @@
 <div align="center">
 
-# Antônio Neves
+# E aí, eu sou o Neves
 
-### Análise de Dados · Ciência de Dados · Machine Learning
+### Estudante de Engenharia de Software · Ciência de Dados · Machine Learning
+
+Uso dados e software para responder perguntas e criar soluções úteis.
+
+<p>
+  <a href="https://www.linkedin.com/in/neveszr/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" align="center" alt="LinkedIn"></a>
+  <a href="mailto:neveszr12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" align="center" alt="E-mail"></a>
+  &nbsp;<a href="mailto:neveszr12@gmail.com">neveszr12@gmail.com</a>
+</p>
 
 </div>
 
@@ -53,16 +61,6 @@ Meus projetos envolvem **Análise de Dados, Ciência de Dados e Machine Learning
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,docker,maven" alt="Git, GitHub, Docker e Maven">
-</p>
-
----
-
-## ✦ Contatos
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/neveszr/"><img src="https://skillicons.dev/icons?i=linkedin" height="32" align="center" alt="LinkedIn"></a>
-  <a href="mailto:neveszr12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="32" align="center" alt="E-mail"></a>
-  &nbsp;<a href="mailto:neveszr12@gmail.com">neveszr12@gmail.com</a>
 </p>
 
 ---
