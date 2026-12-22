@@ -26,7 +26,7 @@ Fora da faculdade, sou **cofundador da Koble Group**, onde desenvolvo sistemas e
 
 ## Principais interesses
 
-<img src="img/brain.png" width="200" align="right" alt="Ilustração de um cérebro">
+<img src="img/brain.png" width="24%" align="right" alt="Ilustração de um cérebro">
 
 - Análise exploratória e tratamento de dados
 - Visualização de dados e dashboards
