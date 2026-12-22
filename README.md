@@ -1,35 +1,71 @@
 <div align="center">
-  <h2>About Me</h2>
+
+# Antônio Neves
+
+### Análise de Dados · Ciência de Dados · Machine Learning
+
 </div>
 
-<img src="img/brain.png" width="190" align="left" alt="Brain illustration">
+---
 
-<h3>✦ E aí! Eu sou o Neves</h3>
+## ✦ Sobre mim
 
-Estudante de Engenharia de Software (UNIFSA) com foco em Ciência de Dados. Estudo Python, estatística, bancos de dados, visualização e Machine Learning para criar soluções escaláveis orientadas por dados.
+Sou **estudante de Engenharia de Software no Centro Universitário Santo Agostinho (UNIFSA)** e direciono meus estudos para a área de dados.
 
-<br>
+Meus projetos envolvem **Análise de Dados, Ciência de Dados e Machine Learning**, do tratamento da base até a apresentação dos resultados. Também desenvolvo **APIs com Java e Spring Boot**, e gosto de unir as duas áreas para transformar análises e modelos em aplicações que as pessoas possam usar.
 
-<hr>
+---
 
-<img src="img/fogo.png" width="170" align="right" alt="Fire illustration">
+## ✦ Principais interesses
 
-<h3>✦ Contatos</h3>
+- Análise exploratória e tratamento de dados
+- Visualização de dados e dashboards
+- Estatística, probabilidade e simulação
+- Ciência de Dados aplicada à saúde e aos negócios
+- Machine Learning: classificação e agrupamento
+- Interpretação e explicabilidade de modelos
+- Bancos de dados e SQL
+- APIs e aplicações orientadas a dados
 
-<a href="https://www.linkedin.com/in/neveszr/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn">
-</a>
+---
 
-<br>
+## ✦ Tecnologias
 
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" width="100" valign="middle" alt="Gmail">&nbsp;<a href="mailto:neveszr12@gmail.com">neveszr12@gmail.com</a>
+### Dados e Machine Learning
 
-<br>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,sklearn" alt="Python e scikit-learn">
+</p>
 
-> *“Keep Moving Forward.”*  
+### Back-end e banco de dados
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,fastapi,postgres" alt="Java, Spring Boot, FastAPI e PostgreSQL">
+</p>
+
+### Front-end
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS e JavaScript">
+</p>
+
+### Ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,maven" alt="Git, GitHub, Docker e Maven">
+</p>
+
+---
+
+## ✦ Contatos
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/neveszr/"><img src="https://skillicons.dev/icons?i=linkedin" height="32" align="center" alt="LinkedIn"></a>
+  <a href="mailto:neveszr12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="32" align="center" alt="E-mail"></a>
+  &nbsp;<a href="mailto:neveszr12@gmail.com">neveszr12@gmail.com</a>
+</p>
+
+---
+
+> *“Keep Moving Forward.”*<br>
 > — Walt Disney
-
-<hr align="left" width="75%">
-
-<br clear="left"/>
-<br clear="right"/>
