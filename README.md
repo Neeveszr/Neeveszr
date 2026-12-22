@@ -14,15 +14,17 @@
 
 ---
 
-## ✦ Sobre mim
+## Sobre mim
 
 Sou **estudante de Engenharia de Software no Centro Universitário Santo Agostinho (UNIFSA)** e direciono meus estudos para a área de dados.
 
 Meus projetos envolvem **Análise de Dados, Ciência de Dados e Machine Learning**, do tratamento da base até a apresentação dos resultados. Também desenvolvo **APIs com Java e Spring Boot**, e gosto de unir as duas áreas para transformar análises e modelos em aplicações que as pessoas possam usar.
 
+Fora da faculdade, sou **cofundador da Koble Group**, onde desenvolvo sistemas e sites sob demanda para pequenas empresas.
+
 ---
 
-## ✦ Principais interesses
+## Principais interesses
 
 - Análise exploratória e tratamento de dados
 - Visualização de dados e dashboards
@@ -30,10 +32,13 @@ Meus projetos envolvem **Análise de Dados, Ciência de Dados e Machine Learning
 - Ciência de Dados aplicada à saúde e aos negócios
 - Machine Learning: classificação e agrupamento
 - Interpretação e explicabilidade de modelos
+- Bancos de dados e SQL
+- APIs e aplicações orientadas a dados
+- Automação de processos com ferramentas de IA
 
 ---
 
-## ✦ Tecnologias
+## Tecnologias
 
 ### Dados e Machine Learning
 
