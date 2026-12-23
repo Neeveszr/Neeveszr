@@ -5,7 +5,7 @@
 ### Estudante de Engenharia de Software · Ciência de Dados · Machine Learning
 
 <p>
-  <a href="https://www.linkedin.com/in/neveszr/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" align="center" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/antonionevesaguiar/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" align="center" alt="LinkedIn"></a>
   <a href="mailto:neveszr12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" align="center" alt="E-mail"></a>
   &nbsp;<a href="mailto:neveszr12@gmail.com">neveszr12@gmail.com</a>
 </p>
